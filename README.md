@@ -33,6 +33,17 @@ FastAPI、LangChain、RAG、Embedding、Chroma、MCP、MySQL、Vue 3、SSE。
 - 复用课表查询与计划保存服务，页面使用分页结果，工具使用适合当前数据量的完整列表；不同入口独立管理会话和返回结构。
 
 
+**业务主体：**
+
+<img width="653" height="470" alt="业务" src="https://github.com/user-attachments/assets/cb49b245-f0ad-4ac8-9b1b-8bc3b8c9219f" />
+
+
+**对话时序流：**
+
+<img width="1529" height="871" alt="时序流" src="https://github.com/user-attachments/assets/76aacd0e-17f9-4fd8-b2dc-7d69b1e68904" />
+
+
+
 
 **管理员界面：**
 <img width="2539" height="790" alt="管理员1" src="https://github.com/user-attachments/assets/3ad7379a-db1f-429a-8e37-46c614016473" />
